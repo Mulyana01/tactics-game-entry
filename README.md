@@ -1,8 +1,8 @@
 # 🔥 Embergrid Command — Turn-Based Tactics
 
-![Bounty](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)
-![Rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Mulyana01/tactics-game-entry/rank.svg)
-![Reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Mulyana01/tactics-game-entry/reward.svg)
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Mulyana01/tactics-game-entry/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Mulyana01/tactics-game-entry/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 
 A browser turn-based tactics game built for the make.fun bounty
 **“Make the best turn-based tactics game”**
